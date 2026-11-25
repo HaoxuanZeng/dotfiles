@@ -168,7 +168,7 @@ local snippets = {
   { trigger = "lr{", replacement = "\\left\\{ $1 \\right\\}", options = "mAw" },
   { trigger = "lr<", replacement = "\\left\\langle $1 \\right\\rangle", options = "mAw" },
   { trigger = "lr|", replacement = "\\left| $1 \\right|", options = "mAw" },
-  { trigger = "<>", replacement = "\\langle $1 \\rangle", options = "mA" },
+  { trigger = "<>", replacement = "\\left\\langle $1 \\right\\rangle", options = "mA" },
   { trigger = "abs", replacement = "\\lvert $1 \\rvert", options = "mAw" },
   { trigger = "norm", replacement = "\\lVert $1 \\rVert", options = "mAw" },
   { trigger = "set", replacement = "\\{ $1 \\}", options = "mAw" },

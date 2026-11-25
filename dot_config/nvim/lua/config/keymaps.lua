@@ -4,16 +4,6 @@ return {
     opts = {
       mappings = {
         n = {
-          ["<Leader>w"] = false,
-          ["<Leader>n"] = false,
-          ["<Leader>c"] = false,
-          ["<Leader>C"] = false,
-          ["<Leader>q"] = false,
-          ["<Leader>Q"] = false,
-          ["<Leader>R"] = false,
-          ["<Leader>e"] = false,
-          ["<Leader>o"] = false,
-          ["<Leader>/"] = false,
           ["<C-S>"] = false,
           ["<C-Q>"] = false,
           ["<C-H>"] = false,
@@ -30,13 +20,6 @@ return {
           gcO = false,
 
           -- <Leader>f shortcuts
-          ["<Leader>ff"] = false, -- Cmd-P
-          ["<Leader>fC"] = false, -- Cmd-Shift-P
-          ["<Leader>fF"] = false, -- fa: All files
-          ["<Leader>fW"] = false, -- fG: Grep all files
-          ["<Leader>fo"] = false, -- fr: Recent files
-          ["<Leader>fO"] = false, -- fR: Recent files in this directory
-          ["<Leader>f'"] = false, -- fM: Marks
           ["<Leader>fa"] = {
             function() require("snacks").picker.files { hidden = true, ignored = true } end,
             desc = "All files",
@@ -138,39 +121,14 @@ return {
           ["<Leader>fy"] = { function() require("snacks").picker.registers() end, desc = "Yank registers" },
 
           -- <Leader>l shortcuts
-          ["<Leader>lD"] = false, -- le: Errors and diagnostics
-          ["<Leader>lS"] = false, -- lo: Outline
           ["<Leader>le"] = { function() require("snacks").picker.diagnostics() end, desc = "Errors / diagnostics" },
           ["<Leader>lo"] = { function() require("aerial").toggle() end, desc = "Outline" },
 
-          -- <Leader>g shortcuts
-          ["<Leader>gb"] = false,
-          ["<Leader>gc"] = false,
-          ["<Leader>gC"] = false,
-          ["<Leader>gt"] = false,
-          ["<Leader>gT"] = false,
-          ["<Leader>gg"] = false,
-          ["<Leader>go"] = false,
-          ["<Leader>g|"] = false,
-          ["<Leader>gn"] = false,
-          ["<Leader>gnt"] = false,
-          ["<Leader>gnc"] = false,
-          ["<Leader>gnd"] = false,
-          ["<Leader>gnk"] = false,
-          ["<Leader>gnf"] = false,
-          ["<Leader>gnh"] = false,
-          ["<Leader>gnv"] = false,
-
-          -- <Leader>t shortcuts
-          ["<Leader>t"] = false,
-          ["<Leader>tf"] = false,
-          ["<Leader>th"] = false,
-          ["<Leader>tv"] = false,
-          ["<Leader>tn"] = false,
-          ["<Leader>tp"] = false,
-          ["<Leader>tl"] = false,
-          ["<Leader>tt"] = false,
-          ["<Leader>tu"] = false,
+          -- Terminal shortcuts
+          ["<Leader>tv"] = {
+            "<Cmd>ToggleTerm size=84 direction=vertical<CR>",
+            desc = "ToggleTerm vertical split",
+          },
           ["<F7>"] = false,
           ["<C-'>"] = false,
 
@@ -197,11 +155,11 @@ return {
           },
           ["<D-S-g>"] = { "<Cmd>Neotree toggle git_status<CR>", desc = "Toggle Git Panel" },
           ["<D-j>"] = {
-            function() require("snacks").terminal(nil, { count = 1, win = { position = "bottom", height = 0.3 } }) end,
+            "<Cmd>ToggleTerm size=28 direction=horizontal<CR>",
             desc = "Toggle Bottom Terminal",
           },
           ["<D-r>"] = {
-            function() require("snacks").terminal(nil, { count = 2, win = { position = "right", width = 0.4 } }) end,
+            "<Cmd>ToggleTerm size=84 direction=vertical<CR>",
             desc = "Toggle Right Terminal",
           },
           ["<D-Left>"] = { "<Cmd>wincmd h<CR>", desc = "Move to left split" },
@@ -242,17 +200,11 @@ return {
           },
           ["<D-S-g>"] = { "<Esc><Cmd>Neotree toggle git_status<CR>", desc = "Toggle Git Panel" },
           ["<D-j>"] = {
-            function()
-              vim.cmd.stopinsert()
-              require("snacks").terminal(nil, { count = 1, win = { position = "bottom", height = 0.3 } })
-            end,
+            "<Esc><Cmd>ToggleTerm size=28 direction=horizontal<CR>",
             desc = "Toggle Bottom Terminal",
           },
           ["<D-r>"] = {
-            function()
-              vim.cmd.stopinsert()
-              require("snacks").terminal(nil, { count = 2, win = { position = "right", width = 0.4 } })
-            end,
+            "<Esc><Cmd>ToggleTerm size=84 direction=vertical<CR>",
             desc = "Toggle Right Terminal",
           },
           ["<D-Left>"] = { "<Esc><Cmd>wincmd h<CR>", desc = "Move to left split" },
@@ -262,8 +214,6 @@ return {
         },
 
         x = {
-          ["<Leader>/"] = false,
-          ["<Leader>go"] = false,
           ["<C-S>"] = false,
           ["<D-/>"] = { "gc", remap = true, desc = "Toggle Comment Selection" },
           ["<D-Left>"] = { "<Esc><Cmd>wincmd h<CR>", desc = "Move to left split" },
@@ -280,11 +230,11 @@ return {
           ["<C-K>"] = false,
           ["<C-L>"] = false,
           ["<D-j>"] = {
-            function() require("snacks").terminal(nil, { count = 1, win = { position = "bottom", height = 0.3 } }) end,
+            "<Cmd>ToggleTerm size=28 direction=horizontal<CR>",
             desc = "Toggle Bottom Terminal",
           },
           ["<D-r>"] = {
-            function() require("snacks").terminal(nil, { count = 2, win = { position = "right", width = 0.4 } }) end,
+            "<Cmd>ToggleTerm size=84 direction=vertical<CR>",
             desc = "Toggle Right Terminal",
           },
           ["<D-Left>"] = { "<C-\\><C-n><Cmd>wincmd h<CR>", desc = "Move to left split" },
@@ -301,9 +251,6 @@ return {
     opts = {
       mappings = {
         n = {
-          ["<Leader>lG"] = false, -- lw: Workspace symbols
-          ["<Leader>lh"] = false, -- lp: Parameters
-          ["<Leader>lI"] = false, -- ln: Null-ls information
           ["<Leader>lp"] = {
             function() vim.lsp.buf.signature_help() end,
             desc = "Parameters / signature",
