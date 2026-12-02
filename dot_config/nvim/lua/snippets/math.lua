@@ -24,7 +24,6 @@ local snippets = {
   { trigger = "ker", replacement = "\\ker", options = "mAw" },
   { trigger = "gcd", replacement = "\\gcd", options = "mAw" },
   { trigger = "sup", replacement = "\\sup_{$1}", options = "mAw" },
-  { trigger = "inf", replacement = "\\inf_{$1}", options = "mAw" },
 
   -- Greek letters
   { trigger = "alpha", replacement = "\\alpha", options = "mAw" },
