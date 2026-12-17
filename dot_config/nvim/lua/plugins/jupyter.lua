@@ -57,14 +57,13 @@ return {
     opts = { repl_provider = "molten" },
     keys = {
       {
-        "<S-CR>",
+        "<LocalLeader>mr",
         function()
           local python = require("venv-selector").python()
           assert(
             python and python == vim.b.molten_venv_python and #vim.fn.MoltenRunningKernels(true) == 1,
             "Initialize the selected environment with ,mi"
           )
-          vim.cmd.stopinsert()
           local cell = require("notebook-navigator").miniai_spec "i"
           if cell.from.line <= cell.to.line then
             vim.fn.MoltenEvaluateRange(
@@ -75,7 +74,6 @@ return {
             )
           end
         end,
-        mode = { "n", "i" },
         ft = "python",
         desc = "Run current cell",
       },

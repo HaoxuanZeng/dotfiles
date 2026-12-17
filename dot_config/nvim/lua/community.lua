@@ -9,6 +9,7 @@ return {
   { import = "astrocommunity.recipes.heirline-nvchad-statusline" },
   { import = "astrocommunity.recipes.vscode" },
   { import = "astrocommunity.motion.flash-nvim" },
+  { import = "astrocommunity.pack.typst" },
   { import = "astrocommunity.git.neogit" },
   { import = "astrocommunity.code-runner.sniprun" },
   { import = "astrocommunity.git.diffview-nvim" },

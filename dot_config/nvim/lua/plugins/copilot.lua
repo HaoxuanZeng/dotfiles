@@ -6,9 +6,6 @@ return {
   opts = {
     suggestion = {
       auto_trigger = true,
-      keymap = {
-        accept = "<D-y>",
-      },
     },
   },
   specs = {
