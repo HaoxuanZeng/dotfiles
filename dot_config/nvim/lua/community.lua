@@ -10,6 +10,7 @@ return {
   { import = "astrocommunity.recipes.vscode" },
   { import = "astrocommunity.motion.flash-nvim" },
   { import = "astrocommunity.pack.typst" },
+  { import = "astrocommunity.file-explorer.oil-nvim" },
   { import = "astrocommunity.git.neogit" },
   { import = "astrocommunity.code-runner.sniprun" },
   { import = "astrocommunity.git.diffview-nvim" },
