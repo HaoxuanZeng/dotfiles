@@ -17,15 +17,15 @@ themes {
             emphasis_3 "#cc75f4"
         }
         ribbon_selected {
-            base "#eef0f9"
-            background "#17191e"
-            emphasis_0 "#ffd493"
-            emphasis_1 "#54b9ff"
-            emphasis_2 "#00daef"
-            emphasis_3 "#f4587e"
+            base "#17191e"
+            background "#00daef"
+            emphasis_0 "#56370b"
+            emphasis_1 "#163b64"
+            emphasis_2 "#00434b"
+            emphasis_3 "#6e173d"
         }
         ribbon_unselected {
-            base "#858b98"
+            base "#969ca9"
             background "#23262d"
             emphasis_0 "#ffd493"
             emphasis_1 "#54b9ff"
