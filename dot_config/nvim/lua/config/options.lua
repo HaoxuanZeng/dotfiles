@@ -164,6 +164,42 @@ return {
         provider = function() return (" REMOTE: %s "):format(vim.uv.os_gethostname()) end,
         hl = { bold = true },
       })
+
+      local sl = opts.statusline
+      local status = require "astroui.status"
+      local p = status.provider
+
+      -- Diagnostics
+      sl[10] = status.component.diagnostics { surround = false }
+
+      -- Cursor position, encoding and filetype
+      sl[11] = {
+        condition = function() return vim.bo.buftype == "" end,
+        { provider = "  Ln %l, Col %v  " },
+        { provider = p.file_encoding(), hl = { fg = "git_branch_fg" } },
+        { provider = p.filetype { separator = { left = "  {} ", right = " " } } },
+      }
+
+      -- LSP
+      sl[12] = status.component.builder {
+        {
+          provider = p.lsp_client_names {
+            separator = { left = " 󰄭 ", right = " " },
+            integrations = { null_ls = false },
+          },
+        },
+        surround = { separator = { "", "" }, color = { main = "file_info_bg", right = "blank_bg" } },
+      }
+
+      -- Working directory
+      sl[13] = status.component.builder {
+        { provider = "  %{fnamemodify(getcwd(), ':t')} " },
+        hl = { fg = "mode_fg", bold = true },
+        surround = {
+          separator = { "", "" },
+          color = function() return { main = status.hl.mode_bg(), left = "blank_bg" } end,
+        },
+      }
     end,
   },
 }
