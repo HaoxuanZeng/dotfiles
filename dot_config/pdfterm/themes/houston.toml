@@ -1,0 +1,20 @@
+[colors]
+bg = "#17191e"
+bg_dark = "#23262d"
+bg_dark1 = "#17191e"
+bg_highlight = "#3a2840"
+fg = "#eef0f9"
+fg_dark = "#bfc1c9"
+comment = "#909198"
+dark3 = "#858b98"
+blue = "#54b9ff"
+blue1 = "#acafff"
+blue7 = "#545864"
+cyan = "#00daef"
+green = "#4bf3c8"
+magenta = "#cc75f4"
+yellow = "#ffd493"
+
+[document]
+background = "#17191e"
+foreground = "#eef0f9"

@@ -11,7 +11,13 @@ return {
         function()
           require("snacks").terminal.toggle(nil, {
             count = 2,
-            win = { position = "right", width = 0.5 },
+            win = {
+              position = "right",
+              width = 0.5,
+              wo = {
+                winhighlight = "",
+              },
+            },
           })
         end,
         desc = "Toggle right Snacks terminal",
