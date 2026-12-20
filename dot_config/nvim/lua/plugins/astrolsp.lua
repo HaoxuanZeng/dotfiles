@@ -8,6 +8,20 @@ return {
   "AstroNvim/astrolsp",
   ---@type AstroLSPOpts
   opts = {
+    defaults = {
+      hover = {
+        border = "rounded",
+        max_width = 85,
+        max_height = 30,
+        silent = true,
+      },
+      signature_help = {
+        border = "rounded",
+        max_width = 75,
+        max_height = 8,
+        silent = true,
+      },
+    },
     -- Configuration table of features provided by AstroLSP
     features = {
       codelens = true, -- enable/disable codelens refresh on start
@@ -42,7 +56,22 @@ return {
     -- customize language server configuration passed to `vim.lsp.config`
     -- client specific configuration can also go in `lsp/` in your configuration root (see `:h lsp-config`)
     config = {
-      -- ["*"] = { capabilities = {} }, -- modify default LSP client settings such as capabilities
+      pyright = {
+        settings = {
+          pyright = {
+            disableOrganizeImports = true,
+          },
+        },
+      },
+      rust_analyzer = {
+        settings = {
+          ["rust-analyzer"] = {
+            check = {
+              command = "clippy",
+            },
+          },
+        },
+      },
     },
     -- customize how language servers are attached
     handlers = {

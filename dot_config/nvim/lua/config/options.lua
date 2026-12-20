@@ -48,6 +48,65 @@ return {
             auto_insert = false,
           },
         },
+        menu = {
+          border = "rounded",
+          max_height = 15,
+          scrollbar = false,
+
+          draw = {
+            gap = 1,
+            padding = 1,
+            treesitter = { "lsp" },
+
+            columns = {
+              { "kind_icon" },
+              { "label" },
+              { "kind" },
+              { "label_description" },
+            },
+
+            components = {
+              label = {
+                width = { max = 26 },
+              },
+              label_description = {
+                width = { max = 20 },
+              },
+            },
+          },
+        },
+        documentation = {
+          auto_show = true,
+          auto_show_delay_ms = 0,
+          update_delay_ms = 80,
+          treesitter_highlighting = true,
+
+          window = {
+            border = "rounded",
+            scrollbar = true,
+
+            max_width = 68,
+            max_height = 28,
+            desired_min_width = 36,
+            desired_min_height = 10,
+
+            direction_priority = {
+              menu_north = { "e", "w", "n", "s" },
+              menu_south = { "e", "w", "s", "n" },
+            },
+          },
+        },
+        ghost_text = {
+          enabled = false,
+        },
+      },
+      signature = {
+        enabled = true,
+        window = {
+          border = "rounded",
+          max_width = 75,
+          max_height = 8,
+        },
       },
     },
   },
