@@ -1,0 +1,74 @@
+{
+  "private": true,
+  "skills": [
+    {
+      "source": "anthropics/skills",
+      "ref": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "skills": [
+        "doc-coauthoring",
+        "docx",
+        "frontend-design",
+        "mcp-builder",
+        "pdf",
+        "pptx",
+        "skill-creator",
+        "xlsx"
+      ]
+    },
+    {
+      "source": "gjbex/scientific-computing-skills",
+      "ref": "564acdbfa52e3f6256b84754c27ca483974524fc",
+      "skills": [
+        "scientific-numerics-review",
+        "scientific-profiling",
+        "scientific-reproducibility",
+        "scientific-testing"
+      ]
+    },
+    {
+      "source": "hardikpandya/stop-slop",
+      "ref": "8da1f030185bdfe8471220585162991eaeb970e9",
+      "skills": [
+        "stop-slop"
+      ]
+    },
+    {
+      "source": "microsoft/typescript-skills",
+      "ref": "479d4dd7022e9a3a1567591f71ad22f5b0f7fa80",
+      "skills": [
+        "typescript-build-references",
+        "typescript-project-setup",
+        "typescript-publish-types",
+        "typescript-report-issue",
+        "typescript-strict",
+        "typescript-update"
+      ]
+    },
+    {
+      "source": "obsidianmd/obsidian-skills",
+      "ref": "9c9560a870fd490b0e1a847f2c8401a50e2d931d",
+      "skills": [
+        "obsidian-bases",
+        "obsidian-cli",
+        "obsidian-markdown"
+      ]
+    },
+    {
+      "source": "uchicago-dsi/ai-sci-skills",
+      "ref": "4244cfe75a9c6ddc3154ac9e7a777296b2eca03d",
+      "skills": [
+        "humanize",
+        "maintenance-pass",
+        "research-code-parsimony"
+      ]
+    },
+    {
+      "source": "zsviczian/obsidian-excalidraw-plugin",
+      "ref": "a733618469d2bb3019f02fd5f4d389b7e1420e83",
+      "skills": [
+        "excalidraw-automate",
+        "obsidian-excalidraw-cli"
+      ]
+    }
+  ]
+}
